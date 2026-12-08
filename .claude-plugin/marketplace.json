@@ -1,0 +1,11 @@
+{
+  "name": "data-tagging-marketplace",
+  "owner": { "name": "shinbuheon-prog" },
+  "plugins": [
+    {
+      "name": "data-tagging",
+      "source": "./",
+      "description": "개인 데이터 태깅 — 자산 원장 + 검사 + 바닥 에이전트·스킬 세트"
+    }
+  ]
+}

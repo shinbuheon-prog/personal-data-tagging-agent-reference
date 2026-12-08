@@ -1,0 +1,3 @@
+{"id":"routine:daily-log","domain":"운영","locus":"repo","invocation":"수동","cadence":"매일","minutes":15,"reads":["doc:weekly-log","cal:today"],"writes":["doc:weekly-log"],"last_run":"기록 없음","grace_days":2,"no_record_reason":"일정은 캘린더에 있고 원장은 캘린더를 아직 못 읽는다"}
+{"id":"routine:ledger-verify","domain":"관리","locus":"ci","invocation":"자동","cadence":"커밋마다","minutes":0,"reads":["tool:tag-verify"],"writes":[],"last_run":"2026-01-05","grace_days":1}
+{"id":"routine:weekly-reconcile","domain":"관리","locus":"repo","invocation":"수동","cadence":"주 1회","minutes":20,"reads":["doc:reading-notes","doc:workbook-backup"],"writes":[],"last_run":"2026-01-02","grace_days":10}

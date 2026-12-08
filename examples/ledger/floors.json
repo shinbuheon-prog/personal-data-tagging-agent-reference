@@ -1,0 +1,24 @@
+{
+  "min_assets": 5,
+  "max_unmeaning": 1,
+  "max_undecided": 0,
+  "max_unresolved_pointers": 1,
+  "required_routine_ids": [
+    "routine:ledger-verify",
+    "routine:weekly-reconcile"
+  ],
+  "notes": [
+    {
+      "date": "2026-01-05",
+      "floor": "max_unmeaning",
+      "value": 1,
+      "why": "기기 백업 묶음 하나는 내용을 확인하기 전이다. 지어내지 않고 빈칸으로 둔다"
+    },
+    {
+      "date": "2026-01-05",
+      "floor": "max_unresolved_pointers",
+      "value": 1,
+      "why": "일일 기록 루틴이 캘린더를 읽는데 캘린더 자리는 아직 원장에 없다"
+    }
+  ]
+}

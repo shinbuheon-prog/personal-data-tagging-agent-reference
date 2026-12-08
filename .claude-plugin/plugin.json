@@ -1,0 +1,18 @@
+{
+  "name": "data-tagging",
+  "version": "0.1.0",
+  "description": "흩어진 업무 자료에 locus·scope·sensitivity 라벨을 붙이고, 라벨이 맞는지 원장과 검사로 지키는 에이전트·스킬 세트",
+  "keywords": [
+    "data-tagging",
+    "ledger",
+    "governance",
+    "agent",
+    "skills"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "shinbuheon-prog"
+  },
+  "repository": "https://github.com/shinbuheon-prog/personal-data-tagging-agent-reference",
+  "homepage": "https://github.com/shinbuheon-prog/personal-data-tagging-agent-reference"
+}

@@ -1,0 +1,21 @@
+# 비공개 작업 저장소의 .github/workflows/tag-verify.yml 로 복사해 쓴다.
+# 커밋이 길목이다 — 라벨이 어긋난 원장은 머지되지 않는다.
+name: tag-verify
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 검사가 실제로 잡는지 확인
+        run: python3 tools/tag_verify.py --selftest --ledger ledger
+      - name: 원장 대조
+        run: python3 tools/tag_verify.py --ledger ledger

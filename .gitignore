@@ -1,0 +1,8 @@
+# 개인 설정과 실제 원장은 이 저장소에 올리지 않는다
+config/*.local.md
+.claude/*.local.md
+/ledger/
+/scans/
+*.local.json
+__pycache__/
+.DS_Store
